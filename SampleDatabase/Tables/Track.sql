@@ -1,0 +1,6 @@
+﻿CREATE TABLE [dbo].[Track]
+(
+	[Id] INT NOT NULL IDENTITY,
+	[Name] NVARCHAR(50) NOT NULL,
+    CONSTRAINT [PK_Track] PRIMARY KEY ([Id]) 
+)
